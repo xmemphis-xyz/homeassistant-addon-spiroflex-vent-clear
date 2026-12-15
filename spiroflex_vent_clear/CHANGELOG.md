@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.12
+
+- Backend updated to v0.1.12 (commit 895522d).
+
+Backend v0.1.12 release notes:
+
+- Fan RPM is reported only when the controller measures it. Without fan monitoring (tachometer) enabled in the installer menu, the controller reports 0 RPM while the fan runs. The bridge now returns `null` in that case, and the HA RPM sensors show *unavailable* instead of 0 rpm.
+- RPM sensors are disabled by default for new installations.
+- Optional sensors (comfort temperature, filter work days, RPM, service counters) are *unavailable* when the controller does not report them.
+
 ## 0.1.11
 
 - Backend updated to v0.1.11 (commit 832a486).
