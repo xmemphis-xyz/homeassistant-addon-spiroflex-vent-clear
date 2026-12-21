@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.13
+
+- Backend updated to v0.1.13 (commit 3821d21).
+
+Backend v0.1.13 release notes:
+
+- Fixed the HTTP 409 error *"another BOOST command is in progress"* when a BOOST or Kominek switch was tapped again while the previous command was still running.
+- A second command now waits for the running one, up to 40 s in total, instead of being rejected. It then sees the already-changed state and completes as a verified no-op, so HA shows no error.
+- HACS integration code is unchanged; its version is bumped to 0.1.13 to match the release.
+
 ## 0.1.12
 
 - Backend updated to v0.1.12 (commit 895522d).
